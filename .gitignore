@@ -22,5 +22,3 @@ npm-debug.log*
 # Uploads & Runtime storage
 uploads/
 **/uploads/
-logs/
-*.log
